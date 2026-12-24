@@ -1,16 +1,28 @@
-## Hi there 👋
+# Douae Benachour
 
-<!--
-**douae-ba/douae-ba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Élève ingénieure en 5ᵉ année de Génie Informatique à l'ENSA Oujda (Maroc)**
+Développement full-stack · DevOps · Machine Learning
 
-Here are some ideas to get you started:
+🎯 **À la recherche d'un stage de fin d'études (PFE).**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Compétences
+
+**Backend :** Java, Spring Boot, PHP, Symfony, Laravel, Python
+**Frontend & mobile :** React, TypeScript, Tailwind CSS, Android (Java)
+**DevOps :** Docker, Kubernetes, Jenkins, GitLab CI, SonarQube, Ansible, Terraform
+**Données & vision :** Machine Learning, Deep Learning, OpenCV, Streamlit
+
+## 🚀 Projets sélectionnés
+
+| Projet | Description | Technologies |
+|---|---|---|
+| [StageConnect](https://github.com/douae-ba/StageConnect) | Gestion des stages, réalisée en stage au CHU Mohammed VI d'Oujda | Symfony, PHP |
+| [Eldra](https://github.com/douae-ba/Eldra) | Application mobile de gestion des médicaments pour les personnes âgées | Java, Android, Firebase |
+| [Contact Manager](https://github.com/douae-ba/fullstack-contact) | Gestion de contacts avec API REST | React, Laravel |
+| [Clubs Management](https://github.com/douae-ba/clubs-management) | Gestion des clubs universitaires | Symfony, MySQL |
+| [Motion Detection](https://github.com/douae-ba/motion-detection) | Détection de mouvement en temps réel | Python, OpenCV, Streamlit |
+| [Recherche d'images (CBIR)](https://github.com/douae-ba/Projet-CBIR-Streamlit) | Moteur de recherche d'images par le contenu | Python, OpenCV, Streamlit |
+
+## 📫 Contact
+
+N'hésitez pas à me contacter via GitHub.
