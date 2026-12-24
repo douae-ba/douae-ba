@@ -2,7 +2,6 @@
 
 **Étudiante en 5ᵉ année Génie Informatique, option Ingénierie Logicielle et Intelligence Artificielle, à l'ENSA Oujda**
 
-🎯 **À la recherche d'un stage PFE de 6 mois à partir de février 2027.**
 
 📧 douaebenachour@gmail.com · [LinkedIn](https://www.linkedin.com/in/douae-benachour/) · [Portfolio](https://react-tailwind-personal-portfolio-w.vercel.app/)
 
