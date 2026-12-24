@@ -5,11 +5,10 @@
 
 📧 douaebenachour@gmail.com · [LinkedIn](https://www.linkedin.com/in/douae-benachour/) · [Portfolio](https://react-tailwind-personal-portfolio-w.vercel.app/)
 
-<!-- Téléphone : +212 647 319 959 -->
 
 ## 👩‍💻 Profil
 
-Étudiante ingénieure passionnée par le développement logiciel et l'intelligence artificielle, je dispose de compétences couvrant le web, le mobile, le desktop et le DevOps. Curieuse, rigoureuse et orientée solutions, je cherche à mettre en pratique mes acquis au sein d'un environnement stimulant.
+Étudiante ingénieure passionnée par le développement logiciel et l'intelligence artificielle, je dispose de compétences couvrant le web, le mobile, le desktop, le DevOps et IA . Curieuse, rigoureuse et orientée solutions, je cherche à mettre en pratique mes acquis au sein d'un environnement stimulant.
 
 ## 🎓 Formation
 
@@ -32,14 +31,12 @@
 - Panel d'administration (CRUD) : participants, équipes et compétitions
 - **Stack :** Symfony, PHP, MySQL, Twig, JavaScript, API reCAPTCHA
 
-<!--
 ### Développeuse Web Full-Stack (stage d'initiation) · CHU Mohammed VI, Oujda
-Juillet 2025
-- StageConnect : application web de gestion centralisée des stages
+*Juillet 2025*
+- [StageConnect](https://github.com/douae-ba/StageConnect) : application web de gestion centralisée des stages
 - Gestion des rôles (Admin, Stagiaire, Encadrant) avec dashboards dédiés
 - Messagerie et dépôt de fichiers pour le suivi pédagogique
-- Stack : Symfony, PHP, MySQL, Twig, Bootstrap, JavaScript
--->
+- **Stack :** Symfony, PHP, MySQL, Twig, Bootstrap, JavaScript
 
 ## 🚀 Projets
 
@@ -55,37 +52,40 @@ Juillet 2025
 - Scan de codes-barres avec l'API OpenFoodFacts
 - **Stack :** Java, XML, Android Studio, Firebase Authentication, Cloud Firestore, Room, SQLite, Retrofit, Git
 
+### [Application web de gestion des clubs universitaires](https://github.com/douae-ba/clubs-management)
+- Authentification sécurisée, gestion des rôles, des clubs, des activités et des événements
+- Tableau de bord administrateur, upload d'images, interface responsive
+- **Stack :** Symfony, PHP, MySQL, Twig, Bootstrap, JavaScript, Git/GitHub
+
+### Gestion de cabinet médical (application desktop, 2023)
+- Gestion des patients, rendez-vous et traitements, avec visualisation de statistiques
+- Tableau de bord médecin avec gestion des comptes utilisateurs
+- **Stack :** Java, JavaFX, FXML, MySQL, Maven
+
+### [Gestion de bibliothèque](https://github.com/douae-ba/python_project) (application desktop, 2023)
+- Gestion des livres, membres et emprunts, avec historique des transactions
+- Interface graphique PyQt5, statistiques, sauvegarde CSV/TXT
+- **Stack :** Python, PyQt5, Matplotlib, POO, CSV/TXT, Git/GitHub
+
+### [Moteur de recherche d'images (CBIR)](https://github.com/douae-ba/Projet-CBIR-Streamlit)
+- Indexation et recherche par le contenu sur une base de 1000 images
+- Histogrammes de couleurs (RGB, HSV, Lab) et distances Intersection, Chi², Euclidienne, Corrélation
+- Analyse des performances et des limites (fossé sémantique, généralisation)
+- **Stack :** Python, OpenCV, NumPy, Streamlit, JSON
+
+### [Détection de mouvement en temps réel](https://github.com/douae-ba/motion-detection)
+- Détection à partir de vidéos ou d'une webcam
+- Algorithmes MOG2, KNN et Frame Differencing, avec paramètres configurables
+- Bounding boxes, FPS et nombre d'objets détectés en temps réel
+- **Stack :** Python, OpenCV, NumPy, Streamlit
+
 ### Autres projets
 
 | Projet | Description | Technologies |
 |---|---|---|
-| [StageConnect](https://github.com/douae-ba/StageConnect) | Gestion des stages, réalisée au CHU Mohammed VI | Symfony, PHP |
 | [Contact Manager](https://github.com/douae-ba/fullstack-contact) | Gestion de contacts avec API REST | React, Laravel |
-| [Clubs Management](https://github.com/douae-ba/clubs-management) | Gestion des clubs universitaires | Symfony, MySQL |
-| [Motion Detection](https://github.com/douae-ba/motion-detection) | Détection de mouvement en temps réel | Python, OpenCV, Streamlit |
-| [Recherche d'images (CBIR)](https://github.com/douae-ba/Projet-CBIR-Streamlit) | Recherche d'images par le contenu | Python, OpenCV, Streamlit |
 | [MediTrack](https://github.com/ikramchahlal/MediTrack) | Projet collaboratif : traitements et rendez-vous des patients | Java |
-| [Bibliothèque](https://github.com/douae-ba/python_project) | Gestion de bibliothèque avec interface graphique | Python, PyQt5 |
 | [Portfolio](https://github.com/douae-ba/douae-benachour) | Mon portfolio personnel | React, Tailwind CSS |
-
-<!--
-Détails complémentaires des projets
-
-Clubs universitaires : authentification sécurisée, rôles, clubs, activités et événements ; tableau de bord administrateur, upload d'images, interface responsive.
-Stack : Symfony, PHP, MySQL, Twig, Bootstrap, JavaScript, Git/GitHub
-
-Gestion de Cabinet Médical (application desktop, 2023) : patients, rendez-vous, traitements, statistiques, comptes utilisateurs.
-Stack : Java, JavaFX, FXML, MySQL, Maven
-
-Gestion de Bibliothèque (2023) : livres, membres, emprunts, historique, statistiques, sauvegarde CSV/TXT.
-Stack : Python, PyQt5, Matplotlib, POO
-
-Moteur de recherche d'images (CBIR) : base de 1000 images, histogrammes RGB, HSV, Lab ; distances Intersection, Chi², Euclidienne, Corrélation ; analyse du fossé sémantique.
-Stack : Python, OpenCV, NumPy, Streamlit, JSON
-
-Détection de mouvement : vidéo ou webcam, MOG2, KNN, Frame Differencing, bounding boxes, FPS et nombre d'objets.
-Stack : Python, OpenCV, NumPy, Streamlit
--->
 
 ## 🛠️ Compétences
 
@@ -100,7 +100,6 @@ Stack : Python, OpenCV, NumPy, Streamlit
 - **Deep Learning et NLP :** CNN, RNN, LSTM, Transformers, Transfer Learning, TF-IDF, Word2Vec
 - **Mobile :** Android Studio (Java, Kotlin)
 
-<!-- BI et visualisation des données : Power BI -->
 
 ## 🌍 Langues
 
@@ -109,7 +108,6 @@ Arabe (langue maternelle) · Français (B2) · Anglais (C1)
 ## 📜 Certifications
 
 - Oracle Java Foundations (badge), Oracle University
-- Java SE 21: Programming Complete (40 h), Oracle University *(en cours)*
 - Foundational C# with Microsoft, freeCodeCamp et Microsoft
 - Agile Project Management, PM Coaching
 
@@ -119,9 +117,9 @@ Arabe (langue maternelle) · Français (B2) · Anglais (C1)
 
 - **Maison des Sciences de l'Oriental :** organisation des 11ᵉ, 12ᵉ et 13ᵉ éditions du Festival des Sciences, animation des ateliers « Digital Twins & IA » et « École des Sciences », responsable de l'atelier « Système Environnemental »
 
-<!--
+
 Membre active : Club Solidarité, Secrétaire Générale du club Among Us, MagENSAO, Minds and Machines et Informatique (ENSAO) : projets sociaux et techniques collaboratifs.
--->
+
 
 ## 📚 Apprentissage et exercices
 
