@@ -12,7 +12,7 @@ Développement full-stack · DevOps · Machine Learning
 **DevOps :** Docker, Kubernetes, Jenkins, GitLab CI, SonarQube, Ansible, Terraform
 **Données & vision :** Machine Learning, Deep Learning, OpenCV, Streamlit
 
-## 🚀 Projets sélectionnés
+## 🚀 Projets
 
 | Projet | Description | Technologies |
 |---|---|---|
@@ -22,6 +22,15 @@ Développement full-stack · DevOps · Machine Learning
 | [Clubs Management](https://github.com/douae-ba/clubs-management) | Gestion des clubs universitaires | Symfony, MySQL |
 | [Motion Detection](https://github.com/douae-ba/motion-detection) | Détection de mouvement en temps réel | Python, OpenCV, Streamlit |
 | [Recherche d'images (CBIR)](https://github.com/douae-ba/Projet-CBIR-Streamlit) | Moteur de recherche d'images par le contenu | Python, OpenCV, Streamlit |
+| [MediTrack](https://github.com/ikramchahlal/MediTrack) | Projet collaboratif : suivi des traitements et rendez-vous des patients | Java |
+| [Bibliothèque](https://github.com/douae-ba/python_project) | Application de gestion de bibliothèque avec interface graphique | Python, PyQt5 |
+| [Portfolio](https://github.com/douae-ba/douae-benachour) | Mon portfolio personnel | React, Tailwind CSS |
+
+## 📚 Apprentissage et exercices
+
+- [Pipeline Jenkins](https://github.com/douae-ba/jenkins) : premier pipeline CI avec des programmes Java
+- [NeetCode](https://github.com/douae-ba/neetcode-submissions) : algorithmes et structures de données en Java
+- [Projets JavaScript](https://github.com/douae-ba/all_javascript_projects) et [développement web](https://github.com/douae-ba/dev_web) : mini-applications HTML, CSS et JavaScript
 
 ## 📫 Contact
 
